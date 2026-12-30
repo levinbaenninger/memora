@@ -60,13 +60,18 @@ jobs:
     name: Build
     runs-on: ubuntu-latest
     env:
+      BETTER_AUTH_API_KEY: ci-better-auth-api-key
       BETTER_AUTH_SECRET: ci-better-auth-secret
       BETTER_AUTH_URL: http://localhost:3000
       CORS_ORIGIN: http://localhost:3000
       DATABASE_URL: postgresql://user:password@localhost:5432/memora
       GOOGLE_CLIENT_ID: ci-google-client-id
       GOOGLE_CLIENT_SECRET: ci-google-client-secret
+      KV_REST_API_TOKEN: ci-kv-rest-api-token
+      KV_REST_API_URL: http://localhost:8079
       RESEND_API_KEY: re_ci_placeholder
+      SENTRY_AUTH_TOKEN: ci-sentry-auth-token
+      VITE_SENTRY_DSN: https://public@localhost/1
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
