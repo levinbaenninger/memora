@@ -2,6 +2,8 @@ version: 2
 updates:
   - package-ecosystem: "bun"
     directory: "/"
+    assignees:
+      - levinbaenninger
     schedule:
       interval: "weekly"
       day: "monday"
@@ -20,6 +22,8 @@ updates:
     directories:
       - "/"
       - "/.github/actions/setup"
+    assignees:
+      - levinbaenninger
     schedule:
       interval: "weekly"
       day: "monday"

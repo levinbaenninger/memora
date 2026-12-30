@@ -5,10 +5,13 @@
       "dependsOn": ["$TURBO_EXTENDS$", "routes:generate"],
       "outputs": ["$TURBO_EXTENDS$", ".output/**"],
       "env": [
+        "BETTER_AUTH_API_KEY",
         "BETTER_AUTH_SECRET",
         "DATABASE_URL",
         "GOOGLE_CLIENT_ID",
         "GOOGLE_CLIENT_SECRET",
+        "KV_REST_API_TOKEN",
+        "KV_REST_API_URL",
         "OAUTH_PROXY_SECRET",
         "RESEND_API_KEY",
         "SENTRY_AUTH_TOKEN",
